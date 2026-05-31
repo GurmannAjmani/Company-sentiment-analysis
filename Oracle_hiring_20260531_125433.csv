@@ -1,0 +1,2 @@
+company,date,current_openings,prior_openings,drop_pct,window_days,headcount,headcount_mom_growth,freeze_triggered,not_backfilling,freeze_score
+Oracle,2026-05-31,97,97,0.0,0,177170,0.4057714758520634,False,False,0.0
